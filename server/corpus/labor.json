@@ -1,0 +1,24 @@
+{
+  "domain": "labor",
+  "note": "DEMO CHUNKS. These are summaries, not the official text. Replace each text with the exact articles from the Journal officiel (JORADP) and fill the exact URL.",
+  "chunks": [
+    {
+      "id": "l9011-73",
+      "title": "Loi n° 90-11 du 21 avril 1990 relative aux relations de travail, modifiée et complétée",
+      "ref": "Art. 73",
+      "date": "2026-12-11",
+      "url": "https://www.joradp.dz",
+      "verified": false,
+      "text": "Résumé : le licenciement disciplinaire intervient en cas de faute grave commise par le travailleur, selon les cas prévus par la loi et le règlement intérieur, et dans le respect d'une procédure."
+    },
+    {
+      "id": "l9011-73-4",
+      "title": "Loi n° 90-11 du 21 avril 1990 relative aux relations de travail, modifiée et complétée",
+      "ref": "Art. 73-4",
+      "date": "2026-12-11",
+      "url": "https://www.joradp.dz",
+      "verified": false,
+      "text": "Résumé : un licenciement intervenu en violation de ces dispositions est présumé abusif. Le tribunal peut ordonner la réintégration du travailleur avec maintien de ses avantages acquis, ou, en cas de refus de l'une des parties, lui accorder une indemnité qui ne peut être inférieure à six mois de salaire."
+    }
+  ]
+}

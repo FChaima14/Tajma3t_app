@@ -1,0 +1,15 @@
+{
+  "domain": "s12",
+  "note": "DEMO CHUNKS. Replace each text with the exact official wording, and fill date and the exact URL of the source page or Journal officiel issue.",
+  "chunks": [
+    {
+      "id": "s12-portal",
+      "title": "Portail de demande du 12S, ministère de l'Intérieur",
+      "ref": "Service en ligne 12S",
+      "date": "2026-12-11",
+      "url": "http://demande12s.interieur.gov.dz",
+      "verified": false,
+      "text": "L'extrait d'acte de naissance spécial 12S est délivré à partir du registre national numérisé de l'état civil. Il est demandé pour le passeport biométrique et la carte nationale d'identité biométrique. La demande peut se faire en ligne sur le portail demande12s.interieur.gov.dz, ou auprès du service d'état civil de la commune (APC). La demande en ligne peut être suivie avec un numéro de demande."
+    }
+  ]
+}

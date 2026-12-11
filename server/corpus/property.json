@@ -1,0 +1,15 @@
+{
+  "domain": "property",
+  "note": "DEMO CHUNK. Replace with the exact official text and URL.",
+  "chunks": [
+    {
+      "id": "cc-324bis1",
+      "title": "Code civil algérien",
+      "ref": "Art. 324 bis 1",
+      "date": "2026-12-11",
+      "url": "https://www.joradp.dz",
+      "verified": false,
+      "text": "Résumé : les actes portant transfert de propriété d'un immeuble doivent, sous peine de nullité, être établis en la forme authentique, c'est-à-dire devant un notaire."
+    }
+  ]
+}
